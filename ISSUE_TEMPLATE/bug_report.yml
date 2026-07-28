@@ -1,0 +1,18 @@
+## What does this change?
+
+<!-- A sentence or two on what this PR does and why. -->
+
+## Related issue
+
+<!-- Link it, e.g. "Closes #12" — or write N/A if there isn't one. -->
+
+## Checklist
+
+- [ ] I edited canonical source (not a bundled/generated copy), if this repo has a sync pattern like `src/` → `skills/` → `dist/`
+- [ ] I ran the test suite locally and it passes
+- [ ] I updated relevant documentation (README, docs/, or code comments) if behavior changed
+- [ ] I did not commit any real API keys, tokens, or credentials
+
+## Anything reviewers should focus on?
+
+<!-- Optional: flag anything you're unsure about or want a second opinion on. -->
