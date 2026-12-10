@@ -16,11 +16,26 @@ Urban Americans use AI at roughly twice the rate of rural Americans, and rural c
 
 ## What's in this org
 
+### Tools you can install
+
 | Repo | What it is |
 |---|---|
-| [`rural-hospitality-pipeline`](https://github.com/RuralAI/rural-hospitality-pipeline) | Reusable Claude Skills pipeline for rural hospitality outreach — a free, open template a small inn or B&B can install and run themselves |
-| [`rural-ai-training`](https://github.com/RuralAI/rural-ai-training) | Contextualized rural AI training models |
-| [`crai-donor-materials-public`](https://github.com/RuralAI/crai-donor-materials-public) | Draft donor materials, published in the open |
+| [`grant-assistant`](https://github.com/RuralAI/grant-assistant) | A grant pipeline for nonprofits, built on Claude and Airtable. Fill out one seed document, run one installer, and in about 15 minutes you have a grants database with your history loaded and four skills that find, score and log opportunities. A person always decides what to pursue. |
+| [`rural-hospitality-pipeline`](https://github.com/RuralAI/rural-hospitality-pipeline) | Reusable Claude Skills pipeline for rural hospitality outreach: a free, open template a small inn or B&B can install and run themselves. |
+| [`rural-hospitality-seo-blog`](https://github.com/RuralAI/rural-hospitality-seo-blog) | Claude Skills that let a small business run its own SEO blog: research and score topics, draft in the owner's voice, and log to Airtable and Drive. No server to host and no API keys. |
+
+### Research and training
+
+| Repo | What it is |
+|---|---|
+| [`brain-bench`](https://github.com/RuralAI/brain-bench) | Measures how well AI models answer rural questions. 101 questions from CRAI staff, run across GPT, Claude and CRAI's BRAIN knowledge base, graded against criteria the staff wrote. |
+| [`rural-ai-training`](https://github.com/RuralAI/rural-ai-training) | Contextualized rural AI training models. |
+
+### Materials
+
+| Repo | What it is |
+|---|---|
+| [`crai-donor-materials-public`](https://github.com/RuralAI/crai-donor-materials-public) | Draft donor materials, published in the open. |
 
 All published work here is meant to be **taken and reused** by other rural organizations — that's the point of putting it on GitHub rather than keeping it internal.
 
